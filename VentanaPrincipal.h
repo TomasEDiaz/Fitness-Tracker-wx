@@ -11,6 +11,8 @@ protected:
 public:
 	VentanaPrincipal(wxWindow *parent=NULL);
 	~VentanaPrincipal();
+	
+	void ClickAgregarAlimento(wxCommandEvent &event);
 };
 
 #endif
